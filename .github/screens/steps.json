@@ -1,18 +1,18 @@
 {
-  "base": "http://localhost:4139",
-  "out": "/Users/cmather/elements/projects/demos/_shots/fundraising",
-  "debugPort": 9439,
+  "base": "http://localhost:4000",
+  "out": ".github/screens",
   "steps": [
     {
-      "goto": "/signin"
+      "goto": "/signin",
+      "settle": 4000
     },
     {
       "type": "input[name=email]",
-      "text": "maya@raisemeter.test"
+      "text": "maya@example.com"
     },
     {
       "type": "input[name=password]",
-      "text": "raisemeter"
+      "text": "demo"
     },
     {
       "click": "button[type=submit]"

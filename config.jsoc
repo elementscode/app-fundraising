@@ -45,7 +45,7 @@
   },
   email: {
     live: env<boolean>("EMAIL_LIVE", false),
-    from: "Fundraising <receipts@raisemeter.test>",
+    from: "Fundraising <receipts@example.com>",
     host: env("SMTP_HOST"),
     port: env<number>("SMTP_PORT", 587),
     user: env("SMTP_USER"),

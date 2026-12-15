@@ -2,28 +2,28 @@
 -- the donations that got them there
 
 insert into users (email, name, passwordHash) values
-  ('maya@raisemeter.test', 'Maya Okafor', crypt('raisemeter', genSalt('bf', 12))),
-  ('jordan@raisemeter.test', 'Jordan Reyes', crypt('raisemeter', genSalt('bf', 12)));
+  ('maya@example.com', 'Maya Okafor', crypt('demo', genSalt('bf', 12))),
+  ('jordan@example.com', 'Jordan Reyes', crypt('demo', genSalt('bf', 12)));
 
 insert into campaigns (organizerId, slug, title, summary, story, goalCents, coverAsset, featured, createdAt)
 select u.id, c.slug, c.title, c.summary, c.story, c.goalCents, c.coverAsset, c.featured, now() - c.age
 from (values
-  ('maya@raisemeter.test', 'eastside-garden-greenhouse', 'A greenhouse for the Eastside Community Garden',
+  ('maya@example.com', 'eastside-garden-greenhouse', 'A greenhouse for the Eastside Community Garden',
    'Forty families grow food here from April to October. A greenhouse would let us grow all year.',
    E'The Eastside Community Garden started in 2019 on a vacant lot behind the old bus depot. Today it has **42 raised beds**, a tool shed built by volunteers, and a waiting list longer than the garden itself.\n\nEvery bed goes quiet in October. A small greenhouse changes that.\n\n## What the money buys\n\n- A 20 by 30 foot polycarbonate greenhouse kit\n- A concrete footing, poured by a local contractor at cost\n- Rain barrels and a drip line so it waters itself\n- Seed trays and shelving for the spring seedling sale\n\n## Who it helps\n\nThe seedling sale funds the garden''s water bill. Winter greens go to the Eastside Food Pantry, which asked us for fresh produce in the months it gets the least.\n\nWe break ground the week after we hit our goal. Thank you for getting us this far.',
    1200000, 'garden', true, interval '38 days'),
 
-  ('jordan@raisemeter.test', 'riverside-rescue-winter-kennels', 'Winter kennels for Riverside Animal Rescue',
+  ('jordan@example.com', 'riverside-rescue-winter-kennels', 'Winter kennels for Riverside Animal Rescue',
    'Our outdoor kennels are not safe below freezing. Help us move 30 dogs indoors before January.',
    E'Riverside Animal Rescue is run by volunteers and takes in about **300 dogs a year**, most of them from the county shelter''s euthanasia list.\n\nLast winter we lost power twice, and our outdoor runs were too cold for the older dogs. We borrowed space in a volunteer''s garage for six weeks. We cannot do that again.\n\n## The plan\n\nWe are converting the back half of our barn into 30 insulated indoor kennels:\n\n1. Insulation and drywall for the north wall\n2. Radiant floor heating on its own circuit\n3. Washable kennel panels and drains\n4. A backup generator\n\nEvery dollar goes to materials. The labor is donated by two contractors who adopted from us.',
    2500000, 'shelter', true, interval '21 days'),
 
-  ('maya@raisemeter.test', 'maple-street-reading-room', 'A kids'' reading room at the Maple Street Library',
+  ('maya@example.com', 'maple-street-reading-room', 'A kids'' reading room at the Maple Street Library',
    'Turning the library''s old storage room into a bright, quiet place for young readers.',
    E'The Maple Street branch serves a neighborhood with **three elementary schools** and no bookstore. After school the children''s corner is standing room only.\n\nThe branch has an unused storage room with two big windows. With new shelving, carpet, lighting and a few hundred new books, it becomes a reading room just for kids.\n\n## Where it stands\n\nWe hit our goal. Thank you. Anything raised past it goes to the book budget: the librarians have a wish list of 400 titles, starting with graphic novels and books in Spanish and Vietnamese.\n\nThe room opens on the first Saturday of November with a read-aloud and cocoa.',
    800000, 'library', true, interval '60 days'),
 
-  ('jordan@raisemeter.test', 'lincoln-park-court', 'Resurface the Lincoln Park basketball court',
+  ('jordan@example.com', 'lincoln-park-court', 'Resurface the Lincoln Park basketball court',
    'The court has cracks you can lose a ball in. Let''s fix it before next summer''s league.',
    E'The Lincoln Park court hosts a free youth league every summer: **eight teams, 96 kids**, games every Saturday.\n\nThe surface was last redone in 2008. The cracks are now wide enough to turn an ankle, and the city has no money for it in the next two budget cycles.\n\n## What it costs\n\n- Crack repair and a new acrylic surface: $14,000\n- New lines and two breakaway rims: $2,500\n- Two benches for the sidelines: $1,500\n\nThe parks department has approved the work. They only need us to fund it.',
    1800000, 'court', false, interval '4 days')

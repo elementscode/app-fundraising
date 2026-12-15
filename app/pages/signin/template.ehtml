@@ -17,11 +17,11 @@ interface SigninForm {
 
 // The seeded organizers, from the demo seed migration.
 const DEMO_LOGINS = [
-  { name: "Maya Okafor", email: "maya@raisemeter.test", runs: "Garden greenhouse, library reading room" },
-  { name: "Jordan Reyes", email: "jordan@raisemeter.test", runs: "Animal rescue kennels, basketball court" },
+  { name: "Maya Okafor", email: "maya@example.com", runs: "Garden greenhouse, library reading room" },
+  { name: "Jordan Reyes", email: "jordan@example.com", runs: "Animal rescue kennels, basketball court" },
 ];
 
-const DEMO_PASSWORD = "raisemeter";
+const DEMO_PASSWORD = "demo";
 
 function onSubmit(form: SigninForm, next: string) {
   try {
