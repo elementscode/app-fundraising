@@ -1,0 +1,68 @@
+{
+  "base": "http://localhost:4139",
+  "out": "/Users/cmather/elements/projects/demos/_shots/fundraising",
+  "debugPort": 9439,
+  "steps": [
+    {
+      "goto": "/signin"
+    },
+    {
+      "type": "input[name=email]",
+      "text": "maya@raisemeter.test"
+    },
+    {
+      "type": "input[name=password]",
+      "text": "raisemeter"
+    },
+    {
+      "click": "button[type=submit]"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "goto": "/"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "wait": 800
+    },
+    {
+      "shot": "campaigns",
+      "scrollY": 700
+    },
+    {
+      "goto": "/c/eastside-garden-greenhouse"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "campaign"
+    },
+    {
+      "goto": "/dashboard"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "dashboard"
+    },
+    {
+      "eval": "document.querySelector('.mine-item h2 a').click()"
+    },
+    {
+      "wait": 2000
+    },
+    {
+      "wait": 800
+    },
+    {
+      "shot": "manage",
+      "scrollY": 560
+    }
+  ]
+}

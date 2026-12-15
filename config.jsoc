@@ -36,7 +36,7 @@
     address: env("ADDRESS", "127.0.0.1"),
   },
   database: {
-    name: "raisemeter",
+    name: "fundraising",
     host: env("DB_HOST", "127.0.0.1"),
     port: env("DB_PORT", 5433),
     user: env("DB_USER", "postgres"),
@@ -45,7 +45,7 @@
   },
   email: {
     live: env<boolean>("EMAIL_LIVE", false),
-    from: "raisemeter <receipts@raisemeter.test>",
+    from: "Fundraising <receipts@raisemeter.test>",
     host: env("SMTP_HOST"),
     port: env<number>("SMTP_PORT", 587),
     user: env("SMTP_USER"),

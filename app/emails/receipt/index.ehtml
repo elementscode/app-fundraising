@@ -59,7 +59,7 @@ export interface ReceiptDetails {
       <p>You will get the organizer's updates by email as the campaign goes on.</p>
 
       <div class="email-footer">
-        <p>raisemeter · Payment processed by Stripe. Keep this email for your records.</p>
+        <p>Fundraising · Payment processed by Stripe. Keep this email for your records.</p>
       </div>
     </div>
   </body>

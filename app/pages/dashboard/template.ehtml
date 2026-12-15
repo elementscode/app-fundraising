@@ -13,7 +13,7 @@ function totalRaised(campaigns: CampaignCard[]): number {
 
 <html lang="en" class="page-dashboard" (name: string, campaigns: CampaignCard[])>
   <head>
-    <title>Your campaigns · raisemeter</title>
+    <title>Your campaigns · Fundraising</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

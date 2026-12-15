@@ -44,7 +44,7 @@ function useDemo(form: SigninForm, email: string) {
   private form: SigninForm = { email: "", password: "", error: "" },
 )>
   <head>
-    <title>Sign in · raisemeter</title>
+    <title>Sign in · Fundraising</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

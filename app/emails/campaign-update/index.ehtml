@@ -27,7 +27,7 @@ export interface UpdateDetails {
       <p><a class="cta" href={`/c/${update.campaignSlug}`}>See the campaign</a></p>
 
       <div class="email-footer">
-        <p>You are getting this because you gave to {update.campaignTitle} on raisemeter.</p>
+        <p>You are getting this because you gave to {update.campaignTitle} on Fundraising.</p>
       </div>
     </div>
   </body>

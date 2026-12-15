@@ -42,7 +42,7 @@ function onPay(checkoutId: string, form: PayForm) {
   private form: PayForm = { email: "", error: "", emailError: "", busy: false },
 )>
   <head>
-    <title>Checkout · raisemeter</title>
+    <title>Checkout · Fundraising</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

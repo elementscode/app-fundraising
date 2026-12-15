@@ -88,7 +88,7 @@ async function onDonate(campaignId: string, form: DonateState) {
   private form: DonateState = { amount: "50", name: "", anonymous: false, message: "", errors: {}, error: "", busy: false, open: false },
 )>
   <head>
-    <title>{campaign.title} · raisemeter</title>
+    <title>{campaign.title} · Fundraising</title>
     <meta name="description" content={campaign.summary}>
     <meta property="og:image" content={campaign.coverUrl}>
     <link rel="icon" type="image/svg+xml" href={favicon} />

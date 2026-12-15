@@ -79,7 +79,7 @@ function onPost(campaignId: string, draft: UpdateDraft, updates: UpdateRow[]) {
   private draft: UpdateDraft = { title: "", body: "", errors: {}, error: "", sent: "", busy: false },
 )>
   <head>
-    <title>Manage · {campaign.title} · raisemeter</title>
+    <title>Manage · {campaign.title} · Fundraising</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

@@ -92,7 +92,7 @@ function onSubmit(form: NewCampaign) {
   },
 )>
   <head>
-    <title>Start a campaign · raisemeter</title>
+    <title>Start a campaign · Fundraising</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

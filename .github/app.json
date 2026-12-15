@@ -1,0 +1,86 @@
+{
+  "app": "raisemeter",
+  "slug": "fundraising",
+  "name": "Fundraising",
+  "kind": "fundraising site",
+  "lede": "An open source fundraising site for community groups, with campaign pages, a live list of donations, card payments through Stripe and updates emailed to donors. You customize the fundraising site with your AI agent as your group's needs change.",
+  "features": [
+    {
+      "title": "Campaign pages",
+      "text": "Each campaign has a cover photo, a story written in markdown, a goal and a progress bar. Visitors search the campaigns by topic from the home page."
+    },
+    {
+      "title": "Live donations",
+      "text": "A new donation appears in the list of recent donations on the campaign page as soon as it is paid. Visitors with the page open see it without leaving the page."
+    },
+    {
+      "title": "Card payments",
+      "text": "A donor gives any amount by card through Stripe and gets an emailed receipt. Donors do not need an account."
+    },
+    {
+      "title": "Organizer dashboard",
+      "text": "An organizer signs in to see each campaign's total raised, donor count, average gift and the amount still to go."
+    },
+    {
+      "title": "Updates to donors",
+      "text": "An organizer posts an update that shows on the campaign page and is emailed to every person who gave."
+    },
+    {
+      "title": "Donor export",
+      "text": "An organizer downloads a campaign's donations as a CSV file, and starts a new campaign from the dashboard with a cover photo upload."
+    }
+  ],
+  "shots": [
+    {
+      "key": "campaigns",
+      "label": "Campaigns",
+      "text": "The featured campaigns and the other campaigns. Each card shows the amount raised, the goal and the number of donors."
+    },
+    {
+      "key": "campaign",
+      "label": "Campaign",
+      "text": "One campaign with its cover photo, the amount raised against the goal, the Donate button and the recent donations with their messages."
+    },
+    {
+      "key": "dashboard",
+      "label": "Dashboard",
+      "text": "An organizer's campaigns with the amount raised and the progress toward each goal."
+    },
+    {
+      "key": "manage",
+      "label": "Manage",
+      "text": "One campaign's posted updates and its table of donations with each donor's name, email, message and amount."
+    }
+  ],
+  "requests": [
+    "Let a donor choose to give every month instead of once.",
+    "Add a tab on each campaign page that shows the top ten donors by amount.",
+    "Send the organizer an email when a campaign reaches its goal."
+  ],
+  "parts": [
+    {
+      "title": "Live tables",
+      "text": "The recent donations on a campaign page and the donation table on the manage page add each new donation for everyone with the page open."
+    },
+    {
+      "title": "Sign-in and sessions",
+      "text": "Organizers sign in to run campaigns and see their dashboard. Donors give without an account."
+    },
+    {
+      "title": "Jobs",
+      "text": "A background job sends each receipt, and another sends each update to every donor of the campaign."
+    },
+    {
+      "title": "Email",
+      "text": "The receipt email for a donation and the email that carries an organizer's update."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly, such as the functions that search campaigns and start a checkout."
+    },
+    {
+      "title": "File uploads",
+      "text": "An organizer uploads the cover photo when starting a campaign."
+    }
+  ]
+}

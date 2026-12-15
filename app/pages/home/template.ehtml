@@ -32,7 +32,7 @@ function shown(search: Search, campaigns: CampaignCard[]): CampaignCard[] {
   private search: Search = { query: "", results: campaigns, seq: 0 },
 )>
   <head>
-    <title>raisemeter · fundraising for community causes</title>
+    <title>Fundraising · community causes</title>
     <meta name="description" content="Raise money for the garden, the shelter, the library and the court down the street.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

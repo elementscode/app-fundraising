@@ -14,10 +14,10 @@ function onSignout() {
       <div class="page-shell site-header-inner row">
         <a class="site-brand row" href="/">
           <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <rect x="1" y="1" width="22" height="22" rx="6" fill="currentColor"/>
-            <path d="M6 16.5 L10 12 L13 14.5 L18 8" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <rect width="24" height="24" rx="4.5" fill="currentColor"/>
+            <path d="M9.5 6.6 L15.1 12 L9.5 17.4" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           </svg>
-          <span class="site-wordmark">raisemeter</span>
+          <span class="site-wordmark">Fundraising</span>
         </a>
         <nav class="site-nav row">
           <a class="link-muted hide-phone" href="/#campaigns">Browse</a>
@@ -35,7 +35,7 @@ function onSignout() {
 
     <footer class="site-footer">
       <div class="page-shell site-footer-inner cluster">
-        <span>raisemeter · fundraising for the causes down the street</span>
+        <span>Fundraising · for the causes down the street</span>
         <span>Payments by Stripe</span>
       </div>
     </footer>
